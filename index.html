@@ -155,6 +155,16 @@
   .btn-ghost { color: var(--ink); border: 1px solid var(--rule); background: var(--paper); }
   .btn-ghost:hover { border-color: var(--ink); }
 
+  /* ====== Recent writing list ====== */
+  .recent-list { list-style: none; margin: 32px 0 0 0; padding: 0; border-top: 1px solid var(--rule); }
+  .recent-list li { border-bottom: 1px solid var(--rule); }
+  .recent-list a {
+    display: flex; justify-content: space-between; gap: 16px; padding: 14px 0;
+    color: var(--ink); text-decoration: none; font-size: 16px; font-weight: 500;
+  }
+  .recent-list a:hover { color: var(--ink-soft); }
+  .recent-list .date { color: var(--muted); font-size: 13.5px; white-space: nowrap; font-weight: 400; }
+
   /* ====== Stats strip ====== */
   .creds {
     display: grid; grid-template-columns: repeat(4, 1fr); gap: 0;
@@ -508,8 +518,8 @@
     </div>
     <div class="cred">
       <div class="cred-label">Peer review</div>
-      <div class="cred-value">13</div>
-      <div class="cred-foot">Reviews across IEEE, Elsevier &amp; Springer venues</div>
+      <div class="cred-value">20</div>
+      <div class="cred-foot">Paper reviews across IEEE, Elsevier &amp; Springer venues</div>
     </div>
   </section>
 
@@ -627,9 +637,22 @@
 
     </div>
 
+    <ul class="recent-list" aria-label="Recent articles on Medium">
+      <li><a href="https://medium.com/@abhicse24/production-rag-that-does-not-leak-data-6b8686e8cc02">Production RAG That Does Not Leak Data <span class="date">Nov 2026</span></a></li>
+      <li><a href="https://medium.com/@abhicse24/build-the-guardrails-before-the-workloads-f39281bd332f">Build the Guardrails Before the Workloads <span class="date">Nov 2026</span></a></li>
+      <li><a href="https://medium.com/@abhicse24/fraud-decisions-under-100-ms-8bf34267737a">Fraud Decisions Under 100 ms <span class="date">Nov 2026</span></a></li>
+      <li><a href="https://medium.com/@abhicse24/from-event-storm-to-financial-truth-d403897946b9">From Event Storm to Financial Truth <span class="date">Nov 2026</span></a></li>
+      <li><a href="https://medium.com/@abhicse24/a-backup-is-not-a-recovery-plan-4749c7a9e9df">A Backup Is Not a Recovery Plan <span class="date">Nov 2026</span></a></li>
+      <li><a href="https://medium.com/@abhicse24/when-the-network-fails-your-control-plane-must-survive-e61a0842417d">When the Network Fails, Your Control Plane Must Survive <span class="date">Oct 2026</span></a></li>
+      <li><a href="https://medium.com/@abhicse24/black-friday-without-a-meltdown-3fc456fb0d09">Black Friday Without a Meltdown <span class="date">Oct 2026</span></a></li>
+      <li><a href="https://medium.com/@abhicse24/the-one-line-change-that-takes-down-the-world-22b4f8d90b90">The One-Line Change That Takes Down the World <span class="date">Oct 2026</span></a></li>
+      <li><a href="https://medium.com/@abhicse24/active-active-without-split-brain-1aec5c1dcbf1">Active-Active Without Split-Brain <span class="date">Oct 2026</span></a></li>
+      <li><a href="https://medium.com/@abhicse24/when-a-retry-becomes-a-double-charge-2f81977ac644">When a Retry Becomes a Double Charge <span class="date">Oct 2026</span></a></li>
+    </ul>
+
     <div class="more-writing">
       <span class="dot-mono"></span>
-      Peer-reviewed research and industry articles published across IEEE, Zenodo, and Medium.
+      Peer-reviewed research and industry articles published across IEEE, arXiv, Zenodo, and Medium.
     </div>
   </section>
 
@@ -714,7 +737,7 @@
       <div class="project-card">
         <div>
           <div class="project-status"><span class="status-dot"></span>In development</div>
-          <h3><a href="#" data-replace="affiliateforge-url">AffiliateForge</a></h3>
+          <h3>AffiliateForge</h3>
           <p>A production-grade open-source framework for affiliate attribution, event deduplication, fraud detection, and payout orchestration — distilled from patterns built across reward and commerce systems at scale.</p>
           <div class="tag-row">
             <span class="tag">Attribution</span>
@@ -918,6 +941,72 @@
         </div>
       </a>
 
+      <a href="https://arxiv.org/abs/2610.14419" class="article-card">
+        <div>
+          <div class="meta-row">
+            <span class="pill">Cited</span>
+            <span class="pill pub">arXiv:2610.14419 · 2026</span>
+          </div>
+          <h3>HoldSpec: A Machine-Checked Model and Conformance Suite for the Payment Authorization Hold Lifecycle</h3>
+          <p>A TLA+ model of card authorization holds, checked across six provider profiles, with a generated conformance suite that detected all 61 seeded defects, against 69% for a hand-written integration suite. Cited by TrustBound (Nandi et al., arXiv:2611.19551).</p>
+          <span class="read-link">Read the paper →</span>
+        </div>
+        <div class="tag-row">
+          <span class="tag">Formal methods</span>
+          <span class="tag">TLA+</span>
+          <span class="tag">Card payments</span>
+          <span class="tag">Conformance testing</span>
+        </div>
+      </a>
+
+      <a href="https://arxiv.org/abs/2609.04706" class="article-card">
+        <div>
+          <div class="meta-row">
+            <span class="pill pub">arXiv:2609.04706 · 2026</span>
+          </div>
+          <h3>FinalityBench: An Effect-Level Benchmark for Agent Decisions Under Delayed and Conflicting Financial Finality</h3>
+          <p>321 executable tasks in which an agent must act while the processor, ledger, ERP and bank feed disagree, graded on the money the merchant ends up with rather than on accuracy.</p>
+          <span class="read-link">Read the paper →</span>
+        </div>
+        <div class="tag-row">
+          <span class="tag">Benchmark</span>
+          <span class="tag">AI agents</span>
+          <span class="tag">Payments</span>
+        </div>
+      </a>
+
+      <a href="https://arxiv.org/abs/2610.14470" class="article-card">
+        <div>
+          <div class="meta-row">
+            <span class="pill pub">arXiv:2610.14470 · 2026</span>
+          </div>
+          <h3>When Is a Reconciliation Break Real? A Temporal Correctness Contract for Streaming Financial Reconciliation</h3>
+          <p>A contract, and a checker that needs no ground truth, for when a streaming reconciler may declare money missing. It separates early decisions, late sources and real losses.</p>
+          <span class="read-link">Read the paper →</span>
+        </div>
+        <div class="tag-row">
+          <span class="tag">Stream processing</span>
+          <span class="tag">Reconciliation</span>
+          <span class="tag">Apache Flink</span>
+        </div>
+      </a>
+
+      <a href="https://arxiv.org/abs/2609.25960" class="article-card">
+        <div>
+          <div class="meta-row">
+            <span class="pill pub">arXiv:2609.25960 · 2026</span>
+          </div>
+          <h3>CausalLoss-Fin: Attributing Financial-Agent Loss to Decisions and Infrastructure Faults</h3>
+          <p>Splits a financial agent's loss exactly between its own decisions and dropped or delayed infrastructure messages, where agent-only attribution misfiles every infrastructure failure.</p>
+          <span class="read-link">Read the paper →</span>
+        </div>
+        <div class="tag-row">
+          <span class="tag">Causal attribution</span>
+          <span class="tag">AI agents</span>
+          <span class="tag">Fintech</span>
+        </div>
+      </a>
+
       <a href="https://doi.org/10.5281/zenodo.21670659" class="article-card">
         <div>
           <div class="meta-row">
@@ -993,12 +1082,15 @@
         </div>
         <h3>Peer review &amp; judging</h3>
         <p>
-          <strong>Elsevier</strong> — Reviewer, <em>Data in Brief</em> (invited by editor)<br>
+          <strong>Elsevier</strong> — Reviewer, <em>Data in Brief</em> (3 reviews, invited by executive editors)<br>
+          <strong>IEEE CEEE 2026</strong> — Technical Program Committee member and reviewer (10 papers; IEEE Conference #71904)<br>
+          <strong>Springer CSCT 2026</strong> — Reviewer, 5th Congress on Smart Computing Technologies (4 papers)<br>
+          <strong>IEEE GSCon 2027</strong> — Reviewer (2 papers)<br>
           <strong>IEEE InC4 2026</strong> — Paper reviewer (IEEE Conference #70839)<br>
-          <strong>IEEE CEEE 2026</strong> — Paper reviewer (IEEE Conference #71904)<br>
           <strong>Springer SCIS 2026</strong> — External reviewer (LNNS series)<br>
+          <strong>IEEE Student Activities Awards 2026</strong> — Judge (11 nominations)<br>
           <strong>IEEE Senior Member Reference Evaluator</strong> — evaluating SM candidates from the USA, India, and Serbia<br>
-          <strong>USAII Global AI Hackathon 2026</strong> — Mentor<br>
+          <strong>USAII Global AI Hackathon 2026</strong> — Mentor (5,700+ registered students)<br>
           <strong>Ventura Challenge 2026</strong> — Judge
         </p>
       </div>
